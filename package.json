@@ -3,7 +3,7 @@
   "type": "module",
   "version": "6.17.0",
   "engines": {
-    "node": ">=22.23.4"
+    "node": "24.x"
   },
   "packageManager": "pnpm@12.23.0",
   "scripts": {
