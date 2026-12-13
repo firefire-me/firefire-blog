@@ -47,8 +47,8 @@ export const siteConfig: SiteConfig = {
 	// 站点副标题
 	subtitle: "AI 与后端工程笔记",
 
-	// 站点 URL（绑定自定义域名后替换）
-	site_url: "https://firefire-blog.vercel.app",
+	// 站点 URL（Vercel 自定义域名）
+	site_url: "https://blogs.lol1.indevs.in",
 
 	// 站点描述
 	description:
